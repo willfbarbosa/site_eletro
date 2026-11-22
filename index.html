@@ -208,7 +208,7 @@
     position:relative;
     min-height:92vh;
     display:flex;align-items:center;
-    padding:120px 0 80px;
+    padding:72px 0 80px;
     overflow:hidden;
   }
   .hero-bg-rings{
@@ -228,6 +228,18 @@
     0%{top:8%;}
     50%{top:88%;}
     100%{top:8%;}
+  }
+  .hero-logo-banner{
+    position:relative;
+    z-index:2;
+    margin-bottom:32px;
+  }
+  .hero-logo-img{
+    width:100%;
+    max-width:360px;
+    height:auto;
+    display:block;
+    filter:drop-shadow(0 8px 24px rgba(0,0,0,0.65));
   }
   .hero-inner{position:relative;z-index:2;max-width:660px;}
   .hero h1{
@@ -593,7 +605,7 @@
 
   /* ---------- mobile / tablet refinements ---------- */
   @media (max-width:900px){
-    .hero{min-height:auto;padding:100px 0 60px;}
+    .hero{min-height:auto;padding:64px 0 60px;}
     section{padding:70px 0;}
     .cta{padding:80px 0;}
     .section-head{margin-bottom:40px;}
@@ -605,7 +617,9 @@
     .wrap{padding:0 18px;}
     .nav{padding:14px 18px;}
     .brand{font-size:1.15rem;}
-    .hero{padding:90px 0 50px;}
+    .hero{padding:56px 0 50px;}
+    .hero-logo-banner{margin-bottom:24px;}
+    .hero-logo-img{max-width:260px;}
     .hero-actions{flex-direction:column;align-items:stretch;}
     .hero-actions .btn{justify-content:center;}
     .hero-tags{gap:14px 22px;margin-top:38px;}
@@ -683,7 +697,7 @@
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero" style="padding-top:110px;">
+  <section class="hero">
     <div class="scan-line"></div>
     <div class="hero-bg-rings" aria-hidden="true">
       <svg viewBox="0 0 400 400">
@@ -700,6 +714,9 @@
       </svg>
     </div>
     <div class="wrap">
+      <div class="hero-logo-banner">
+        <img src="logo.png?v=2" alt="Eletrozone - Segurança Eletrônica" class="hero-logo-img">
+      </div>
       <div class="hero-inner">
         <span class="eyebrow">Tecnologia · T.I. · Segurança Eletrônica</span>
         <h1>Soluções completas em <span class="hl">tecnologia</span> e <span class="hl">segurança</span> para sua empresa e residência</h1>
