@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Eletrozone | Tecnologia e Segurança Eletrônica</title>
-<meta name="description" content="Soluções completas em Tecnologia e Segurança Eletrônica para sua empresa e residência. Informática, T.I., CFTV, alarmes e automação de portões.">
+<meta name="description" content="Soluções completas em Tecnologia e Segurança Eletrônica para sua empresa e residência. Informática, T.I., CFTV, alarmes, automação de portões e manutenção em placas eletrônicas.">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
 <link rel="icon" type="image/png" href="icon.png">
@@ -132,7 +132,8 @@
     transform:scale(1.03);
     opacity:0.95;
   }
-  .navlinks{display:flex;gap:34px;font-family:'Rajdhani',sans-serif;font-weight:600;font-size:0.95rem;letter-spacing:0.04em;text-transform:uppercase;}
+  .navlinks{display:flex;gap:24px;font-family:'Rajdhani',sans-serif;font-weight:600;font-size:0.95rem;letter-spacing:0.04em;text-transform:uppercase;}
+  @media (max-width:1080px){.navlinks{gap:16px;font-size:0.88rem;}}
   .navlinks a{position:relative;padding:4px 0;color:var(--white-dim);transition:color .2s;}
   .navlinks a:hover{color:var(--white);}
   .navlinks a::after{
@@ -622,6 +623,7 @@
       <a href="#ti">Soluções T.I.</a>
       <a href="#seguranca">Segurança</a>
       <a href="#automacao">Automação</a>
+      <a href="#placas">Placas</a>
       <a href="#contato">Contato</a>
       <div class="navlinks-socials">
         <a href="https://www.instagram.com/zoneeletro/" target="_blank" rel="noopener noreferrer" aria-label="Instagram da Eletrozone" class="social-link" title="Instagram">
@@ -891,6 +893,56 @@
     </div>
   </section>
 
+  <div class="divider"></div>
+
+  <!-- MANUTENCAO EM PLACAS ELETRONICAS -->
+  <section id="placas">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">⚡ Manutenção em Placas Eletrônicas</span>
+        <h2>Diagnóstico preciso em cada circuito</h2>
+        <p>Testes técnicos, manutenção especializada e troca de componentes para restaurar o desempenho das suas placas eletrônicas.</p>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="services services-3">
+        <div class="service bracket" data-service="testes_placas" tabindex="0" role="button" aria-label="Ver detalhes de Testes em placas eletrônicas">
+          <span class="bk-tr"></span><span class="bk-bl"></span>
+          <div class="service-top">
+            <div class="service-icon">🔬</div>
+            <h3>Testes</h3>
+          </div>
+          <ul>
+            <li>Testes de bancada e diagnóstico preciso de falhas</li>
+            <li>Análise de tensões, trilhas e sinais eletrônicos</li>
+          </ul>
+        </div>
+        <div class="service bracket" data-service="manutencao_placas" tabindex="0" role="button" aria-label="Ver detalhes de Manutenção em placas eletrônicas">
+          <span class="bk-tr"></span><span class="bk-bl"></span>
+          <div class="service-top">
+            <div class="service-icon">🛠️</div>
+            <h3>Manutenção</h3>
+          </div>
+          <ul>
+            <li>Manutenção preventiva e corretiva de placas eletrônicas</li>
+            <li>Recuperação de trilhas, limpeza técnica e ressolda</li>
+          </ul>
+        </div>
+        <div class="service bracket" data-service="troca_componentes" tabindex="0" role="button" aria-label="Ver detalhes de Troca de componentes eletrônicos">
+          <span class="bk-tr"></span><span class="bk-bl"></span>
+          <div class="service-top">
+            <div class="service-icon">🔌</div>
+            <h3>Troca de componentes</h3>
+          </div>
+          <ul>
+            <li>Substituição de componentes SMD e PTH com precisão</li>
+            <li>Troca de capacitores, resistores, CIs, relés e conectores</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- STRIP: por que a eletrozone -->
   <div class="strip">
     <div class="wrap">
@@ -986,6 +1038,7 @@
               <option>Soluções em T.I.</option>
               <option>Segurança Eletrônica</option>
               <option>Automação de Portas e Portões</option>
+              <option>Manutenção em Placas Eletrônicas</option>
               <option>Outro</option>
             </select>
           </div>
@@ -1012,6 +1065,7 @@
         <a href="#ti">T.I.</a>
         <a href="#seguranca">Segurança</a>
         <a href="#automacao">Automação</a>
+        <a href="#placas">Placas Eletrônicas</a>
       </div>
       <div class="foot-actions">
         <div class="social-links">
@@ -1282,6 +1336,51 @@
         "Nobreak integrado para funcionamento na falta de energia"
       ],
       whatsappMsg: "Olá! Vim pelo site e gostaria de um orçamento para Automação de Portas."
+    },
+    testes_placas: {
+      title: "Testes em Placas Eletrônicas",
+      eyebrow: "MANUTENÇÃO EM PLACAS ELETRÔNICAS",
+      icon: "🔬",
+      image: "assets/testes_placas.jpg",
+      alt: "Testes de bancada em placas eletrônicas Eletrozone",
+      description: "Realizamos testes laboratoriais completos em bancada eletrônica para identificar com exatidão falhas intermitentes, curtos-circuitos e quedas de tensão antes e depois do reparo.",
+      features: [
+        "Diagnóstico preciso com multímetro, osciloscópio e fonte assimétrica",
+        "Identificação de curtos-circuitos, fugas de corrente e trilhas rompidas",
+        "Inspeção térmica e visual detalhada de toda a placa",
+        "Testes funcionais sob carga para garantir estabilidade após o serviço"
+      ],
+      whatsappMsg: "Olá! Vim pelo site e gostaria de um orçamento para Testes em Placas Eletrônicas."
+    },
+    manutencao_placas: {
+      title: "Manutenção de Placas Eletrônicas",
+      eyebrow: "MANUTENÇÃO EM PLACAS ELETRÔNICAS",
+      icon: "🛠️",
+      image: "assets/manutencao_placas.jpg",
+      alt: "Manutenção técnica de placas eletrônicas Eletrozone",
+      description: "Manutenção corretiva e preventiva em placas eletrônicas de centrais de automação, segurança eletrônica, fontes, equipamentos industriais e informática, prolongando a vida útil do seu equipamento.",
+      features: [
+        "Reparo de placas de portões eletrônicos, centrais de alarme e fontes",
+        "Reconstrução de trilhas danificadas por oxidação ou descarga elétrica",
+        "Ressolda técnica profissional para eliminação de solda fria",
+        "Limpeza química especializada e aplicação de proteção contra umidade"
+      ],
+      whatsappMsg: "Olá! Vim pelo site e gostaria de um orçamento para Manutenção de Placas Eletrônicas."
+    },
+    troca_componentes: {
+      title: "Troca de Componentes Eletrônicos",
+      eyebrow: "MANUTENÇÃO EM PLACAS ELETRÔNICAS",
+      icon: "🔌",
+      image: "assets/troca_componentes.jpg",
+      alt: "Troca de componentes SMD e PTH em placa eletrônica Eletrozone",
+      description: "Substituição de precisão de componentes eletrônicos danificados utilizando equipamentos profissionais de retrabalho SMD e soldagem controlada, restaurando o funcionamento original da placa.",
+      features: [
+        "Substituição de componentes SMD e PTH com estação de ar quente e microsolda",
+        "Troca de capacitores, resistores, diodos, transistores e MOSFETs",
+        "Substituição de circuitos integrados (CIs), relés, fusíveis e conectores",
+        "Uso de componentes novos e testados de alta confiabilidade"
+      ],
+      whatsappMsg: "Olá! Vim pelo site e gostaria de um orçamento para Troca de Componentes em Placas Eletrônicas."
     }
   };
 
